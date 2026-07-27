@@ -1,0 +1,10 @@
+# dependencies / build
+node_modules/
+dist/
+
+# local Netlify state
+.netlify/
+
+# editor & OS noise
+.DS_Store
+Thumbs.db
